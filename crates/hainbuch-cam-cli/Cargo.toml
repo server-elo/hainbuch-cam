@@ -1,0 +1,16 @@
+[package]
+name = "hainbuch-cam-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Standalone CNC CAM CLI & Postprocessor engine for Hainbuch CAM"
+
+[[bin]]
+name = "hainbuch-cam"
+path = "src/main.rs"
+
+[dependencies]
+hainbuch-core.workspace = true
+hainbuch-kernel.workspace = true
+serde.workspace = true
+serde_json.workspace = true
